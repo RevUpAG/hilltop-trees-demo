@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Proposal for Hilltop Trees &amp; Garden · RevUp</title>
+<meta name="description" content="Snap it, text it, book it: a website built around how homeowners ask for tree work, plus the Google work to get Hilltop into the map.">
+<meta name="theme-color" content="#2d2b27">
+<meta property="og:type" content="website"><meta property="og:site_name" content="RevUp Agency Group"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Proposal for Hilltop Trees &amp; Garden">
+<meta property="og:description" content="Snap it. Text it. Book it. Website, Google Business Profile and Google Ads.">
+<meta property="og:image" content="https://revupag.github.io/hilltop-trees-demo/p/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Proposal for Hilltop Trees and Garden by RevUp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="p/img/icon.png"><link rel="apple-touch-icon" href="p/img/icon.png">
+<link rel="preload" href="p/fonts/cal-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="p/fonts/raleway-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className = 'js'</script>
+<style>
+@font-face{font-family:"Cal Sans";src:url(p/fonts/cal-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--graphite:#2d2b27;--electric:#d7f855;--stone:#6e6e5e;--perf:#01634c;--soft:#bebebe;--air:#f0efeb;--band:#8a8a7c;--num:#c3c3b9;--line:#d9d8d1;--white:#faf9f6;
+  --display:"Cal Sans",Poppins,system-ui,sans-serif;--body:Raleway,Lato,system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--pad:max(20px,env(safe-area-inset-left,0px));--hh:64px}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:899px){.row .sr{position:static;width:auto;height:auto;clip-path:none;font-weight:600}}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--air);color:var(--graphite);font:300 17px/1.5 var(--body);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font:400 1em/1 var(--display);letter-spacing:-.03em;word-spacing:.06em;text-wrap:balance;margin:0}
+h3{letter-spacing:-.02em;line-height:1.1}
+p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+b{font-weight:600}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--perf);outline-offset:3px}
+.dark :focus-visible,.green :focus-visible{outline-color:var(--electric)}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--pad)}
+section{padding-block:clamp(48px,7vw,96px)}
+.dark{background:var(--graphite);color:var(--air)}
+.green{background:var(--perf);color:var(--air)}
+.mut{color:var(--stone)}.dark .mut,.green .mut{color:#cfcfc4}
+.h2{font-size:clamp(40px,6.4vw,78px)}
+.h2 .t{color:var(--band)}.dark .h2 .t{color:#8f8f82}.green .h2 .t{color:#9ad1bd}
+.sub{font-size:18px;max-width:560px;margin-top:16px}
+.marker{display:flex;gap:22px;align-items:baseline;border-bottom:1px solid currentColor;padding-bottom:10px;margin-bottom:28px;font-size:15px;font-weight:500}
+.marker span:first-child{min-width:44px}
+.iso{display:block;width:17px;aspect-ratio:183/160;background:url(p/img/iso-graphite.webp) center/contain no-repeat;flex:none}
+.dark .iso,.green .iso,.iso.e{background-image:url(p/img/iso-electric.webp)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 10px 0 26px;border:0;border-radius:99px;background:var(--electric);color:var(--graphite);font:600 17px/1.1 var(--body);text-decoration:none;text-align:center;transition:transform .18s var(--ease),background-color .18s}
+.btn .go{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--graphite);flex:none;transition:transform .3s var(--ease)}
+.btn .go .iso{width:15px;background-image:url(p/img/iso-electric.webp)}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor;padding:0 26px}
+.btn.ink{background:var(--graphite);color:var(--electric)}.btn.ink .go{background:var(--electric)}.btn.ink .go .iso{background-image:url(p/img/iso-graphite.webp)}
+.btn:active{transform:scale(.97)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}.btn:hover .go{transform:rotate(-12deg) scale(1.06)}}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;height:var(--hh);background:var(--air);border-bottom:1px solid var(--graphite)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:18px}
+.duo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.duo>img{height:32px;width:auto}
+.duo .bmc{display:grid;place-items:center;height:44px;padding:2px 6px;position:relative;margin-left:12px}
+.duo .bmc::before{content:"";position:absolute;left:-13px;top:9px;bottom:9px;width:1px;background:var(--soft)}
+.duo .bmc img{height:42px;width:auto}
+.nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-weight:500;font-size:15px}
+.nav a:not(.pill){text-decoration:none;padding-block:10px;position:relative}
+.nav a:not(.pill)::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:2px;background:var(--graphite);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s var(--ease)}
+.nav a.on::after{transform:none}
+.pill{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 8px 0 18px;border-radius:99px;background:var(--graphite);color:var(--electric);font-weight:600;text-decoration:none;white-space:nowrap}
+.pill .iso{width:14px}
+.pill i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--electric)}
+.pill i .iso{background-image:url(p/img/iso-graphite.webp)}
+.prog{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--electric);transform:scaleX(var(--p,0));transform-origin:0 50%}
+@media(max-width:899px){.nav a:not(.pill){display:none}.duo>img{height:27px}.duo .bmc{height:40px}.duo .bmc img{height:34px}}
+@media(max-width:400px){.pill{padding-left:14px;gap:7px;font-size:14px}.duo{gap:11px}.duo .bmc{margin-left:9px}.duo .bmc::before{left:-11px}}
+@media(max-width:340px){.pill b{display:none}.pill{padding:0 6px}}
+
+/* hero */
+.hero{padding-block:34px 56px;overflow:hidden}
+.hg{display:grid;gap:34px;align-items:center}
+.for{font-size:15px;font-weight:500;color:var(--stone)}
+.hero h1{font-size:clamp(52px,14vw,112px);line-height:.96;margin-top:14px}
+.hero h1 span{display:block;color:var(--band)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.45;max-width:520px;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+@media(max-width:899px){.chips{display:none}}
+.chips span{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--graphite);font-size:14px;font-weight:500}
+.chips span.e{background:var(--electric);box-shadow:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+/* the phone tells Matt's own workflow */
+.phone{position:relative;justify-self:center;width:min(100%,330px);padding:12px;border-radius:44px;background:var(--graphite);box-shadow:0 34px 60px -24px rgba(45,43,39,.55)}
+.scr{position:relative;height:clamp(430px,118vw,500px);border-radius:33px;background:#1b1a17;color:var(--air);overflow:hidden}
+.bar{display:flex;justify-content:space-between;padding:14px 24px 0;font-size:13px;font-weight:600}
+.bar i{width:64px;height:18px;border-radius:99px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)}
+.st{position:absolute;inset:44px 0 0;display:flex;flex-direction:column;padding:12px 18px 18px;opacity:0;transform:translateY(16px);transition:opacity .45s,transform .55s var(--ease);pointer-events:none}
+.st.on{opacity:1;transform:none}
+.call{align-items:center;text-align:center;padding-top:34px}
+.call .av{display:grid;place-items:center;width:104px;height:104px;border-radius:50%;background:var(--graphite);box-shadow:0 0 0 0 rgba(215,248,85,.5);animation:ring 1.6s infinite}
+.call .av img{width:82px}
+@keyframes ring{70%{box-shadow:0 0 0 22px rgba(215,248,85,0)}100%{box-shadow:0 0 0 0 rgba(215,248,85,0)}}
+.call h3{font-size:30px;margin-top:20px}
+.call .num{margin-top:6px;font-size:15px;color:#bdbdb2}
+.call .tm{margin-top:4px;font-size:15px;font-variant-numeric:tabular-nums;color:var(--electric);font-weight:600}
+.call .keys{display:grid;grid-template-columns:repeat(3,52px);gap:16px 24px;margin-top:auto}
+.call .keys i{width:52px;height:52px;border-radius:50%;background:#34322d}
+.call .end{grid-column:2;background:#e5484d!important}
+.msgs{gap:10px}
+.msgs .who{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid #34322d;font-weight:600;font-size:15px}
+.msgs .who img{width:36px;height:36px;object-fit:contain;border-radius:50%;background:var(--graphite);padding:2px}
+.bub{align-self:flex-end;max-width:92%;margin-top:8px;padding:12px 14px;border-radius:20px 20px 6px 20px;background:var(--electric);color:var(--graphite);font-size:15px;line-height:1.38;font-weight:500;min-height:46px}
+.bub .cur{display:inline-block;width:2px;height:15px;background:var(--graphite);vertical-align:-2px;margin-left:1px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.dl{align-self:flex-end;font-size:12px;color:#9f9f94;opacity:0;transition:opacity .3s}.dl.on{opacity:1}
+.box{margin-top:auto;padding:12px;border-radius:16px;background:#26241f;font-size:13px;color:#cfcfc4}
+.box b{display:block;color:var(--air);font-size:12px;font-weight:600;margin-bottom:6px}
+.box p{padding:9px 12px;border-radius:12px;background:#1b1a17;color:#9f9f94}
+.box .send{display:flex;justify-content:center;align-items:center;margin-top:9px;min-height:40px;border-radius:12px;background:var(--electric);color:var(--graphite);font-weight:600;font-size:14px;transition:transform .2s}
+.box .send.tap{transform:scale(.94)}
+.ok{justify-content:center;gap:14px}
+.ok .card{padding:18px;border-radius:22px;background:var(--perf)}
+.ok .card .iso{width:24px;margin-bottom:12px}
+.ok h3{font-size:26px;color:var(--air)}
+.ok .card p{margin-top:8px;font-size:14px;color:#cfe6dc}
+.ok .sum{padding:14px;border-radius:18px;background:#26241f;font-size:14px;line-height:1.5}
+.ok .sum b{display:block;color:var(--electric);font-size:12px;margin-bottom:4px}
+.steps{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.steps span{display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;color:var(--stone);transition:background-color .3s,color .3s}
+.steps span.on{background:var(--graphite);color:var(--electric)}
+@media(min-width:900px){.hg{grid-template-columns:1.25fr 1fr;gap:56px}.hero{padding-block:56px 84px}.phone{justify-self:end}}
+
+/* feedback */
+.fb{border-top:1px solid var(--graphite)}
+.fb li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.fb .n{font:400 22px/1.1 var(--display);color:var(--perf)}
+.fb p{font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.tag{grid-column:3;justify-self:end;display:inline-flex;white-space:nowrap;align-items:center;gap:7px;margin-top:1px;padding:5px 12px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.04em;box-shadow:inset 0 0 0 1px var(--graphite);transition:background-color .4s,box-shadow .4s,transform .4s var(--ease)}
+.tag svg{width:13px;height:13px;stroke:currentColor;stroke-width:3;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .5s .15s}
+.js .fb li .tag{transform:scale(.9);opacity:.35}
+.fb li.on .tag{transform:none;opacity:1}
+.fb li.on .tag.d{background:var(--electric);box-shadow:none}
+.fb li.on .tag svg{stroke-dashoffset:0}
+@media(max-width:899px){.tag svg+*{display:none}}
+.todo{margin-top:18px;font-size:14px;color:var(--stone);max-width:760px}
+@media(min-width:900px){.fbg{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}.fb li{grid-template-columns:44px 1fr auto;gap:18px;align-items:center}.tag{grid-column:auto;margin:0}}
+
+/* before and after */
+.cmp{display:grid;gap:34px;margin-top:34px;align-items:start}
+.slider{position:relative;justify-self:center;width:min(100%,260px);padding:10px;border-radius:40px;background:#111;box-shadow:0 30px 60px -24px rgba(0,0,0,.8)}
+.sv{position:relative;aspect-ratio:600/1298;max-height:600px;border-radius:30px;overflow:hidden;background:#000;--x:100%}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.sv .b{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.sv .h{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--electric);pointer-events:none}
+.sv .h::after{content:"";position:absolute;top:50%;left:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:var(--electric) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232d2b27' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 7-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/24px no-repeat}
+.sv .lb{position:absolute;top:14px;padding:5px 11px;border-radius:99px;font-size:12px;font-weight:600;background:rgba(17,17,17,.82);color:#fff}
+.sv .lb.l{left:12px}.sv .lb.r{right:12px;background:var(--electric);color:var(--graphite)}
+.sv input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.tbl{border-top:1px solid #57544d}
+.tbl .hd{display:none}
+.row{display:grid;gap:6px;padding:16px 0;border-bottom:1px solid #57544d}
+.row h3{font:600 16px/1.3 var(--body);letter-spacing:0;color:var(--electric)}
+.row div{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:15.5px;line-height:1.4}
+.row .was{color:#a9a99d}
+.row svg{width:18px;height:18px;margin-top:2px;fill:none;stroke-width:2.6;stroke-linecap:round}
+.row .was svg{stroke:#8f8f82}.row .now svg{stroke:var(--electric)}
+.js .row{opacity:.15;transform:translateY(10px);transition:opacity .5s,transform .6s var(--ease)}
+.row.on{opacity:1!important;transform:none!important}
+.cmp-note{margin-top:14px;font-size:13px;color:#a9a99d}
+@media(min-width:900px){.slider{width:320px}.cmp{grid-template-columns:330px 1fr;gap:64px}
+  .tbl .hd{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px;padding:10px 0;font-size:13px;font-weight:600;color:#a9a99d;border-bottom:1px solid #57544d}
+  .row{grid-template-columns:1.1fr 1fr 1fr;gap:24px;align-items:start}.row h3{color:var(--air)}}
+
+/* google */
+.flow{display:grid;gap:12px;margin-top:34px;counter-reset:f}
+.flow li{position:relative;padding:22px;border-radius:22px;background:rgba(255,255,255,.08);overflow:hidden}
+.flow li::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:var(--electric);transform:scaleX(0);transform-origin:0 50%;transition:transform 1s var(--ease)}
+.flow li.on::before{transform:none}
+.flow li.on{background:rgba(255,255,255,.13)}
+.flow .w{font-size:13px;font-weight:600;color:#9ad1bd}
+.flow h3{font-size:28px;margin:6px 0 8px}
+.flow p{font-size:15.5px;line-height:1.45;color:#dfeee8}
+@media(min-width:900px){.flow{grid-template-columns:repeat(3,1fr);gap:18px}}
+
+/* ads */
+.stats{display:grid;gap:12px;margin-top:34px}
+.stat{padding:22px;border-radius:22px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.stat.k{background:var(--graphite);color:var(--air)}
+.stat .big{font:400 clamp(48px,6vw,70px)/1 var(--display);letter-spacing:-.03em;color:var(--perf);font-variant-numeric:tabular-nums}
+.stat.k .big{color:var(--electric)}
+.stat h3{font-size:22px;margin:8px 0 6px}
+.stat p{font-size:15px;line-height:1.45;color:var(--stone)}.stat.k p{color:#bdbdb2}
+.src{margin-top:12px;font-size:13px;color:var(--stone)}
+@media(min-width:900px){.stats{grid-template-columns:repeat(3,1fr);gap:18px}}
+.vs{display:grid;gap:26px;margin-top:56px;align-items:center}
+.vs h3.h2{font-size:clamp(36px,5vw,60px)}
+.sw{display:inline-grid;grid-template-columns:1fr 1fr;margin-top:22px;padding:5px;border-radius:99px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.sw::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:99px;background:var(--graphite);transition:transform .5s var(--ease)}
+.sw[data-m="on"]::before{transform:translateX(100%)}
+.sw button{position:relative;min-height:44px;padding:0 18px;border:0;background:none;font-weight:600;font-size:15px;transition:color .3s}
+.sw button[aria-pressed="true"]{color:var(--electric)}
+.chart{padding:22px;border-radius:22px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.bars{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:1px solid var(--graphite)}
+.bars i{flex:1;height:calc(var(--h)*100%);min-height:2px;border-radius:6px 6px 0 0;background:var(--perf);transition:height .7s var(--ease),background-color .5s}
+.bars i.l{background:repeating-linear-gradient(-45deg,var(--soft) 0 5px,#d6d5ce 5px 10px)}
+.chart .cap{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:13px;color:var(--stone)}
+.chart ul{display:grid;gap:8px;margin-top:18px;font-size:15.5px}
+.chart li{display:grid;grid-template-columns:18px 1fr;gap:10px}
+.chart li::before{content:"";width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--graphite)}
+.chart .res{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font:400 24px/1.15 var(--display);letter-spacing:-.02em}
+.chart[data-m="on"] .res{color:var(--perf)}
+.legend{display:inline-flex;align-items:center;gap:7px}.legend i{width:14px;height:10px;border-radius:2px;background:repeating-linear-gradient(-45deg,var(--soft) 0 3px,#d6d5ce 3px 6px)}
+@media(min-width:900px){.vs{grid-template-columns:1fr 1fr;gap:56px}}
+.feat{display:grid;gap:20px;margin-top:48px}
+.feat li{border-top:3px solid var(--perf);padding-top:12px}
+.feat h3{font-size:22px}
+.feat p{margin-top:6px;font-size:15.5px;line-height:1.45;color:var(--stone)}
+@media(min-width:900px){.feat{grid-template-columns:repeat(3,1fr);gap:28px}}
+
+/* investment */
+.plans{display:grid;gap:14px}
+.plan{display:flex;flex-direction:column;padding:26px;border-radius:26px;background:#38362f;box-shadow:inset 0 0 0 1px #57544d}
+.plan .k{font-size:13px;font-weight:600;color:var(--electric)}
+.plan h3{font-size:clamp(28px,3vw,36px);margin-top:10px}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-top:16px}
+.price b{font:400 clamp(56px,7vw,84px)/1 var(--display);letter-spacing:-.03em;color:var(--electric)}
+.price span{font-size:15px;color:#cfcfc4}
+.then{margin-top:6px;font-size:15px;color:#cfcfc4}.then b{color:var(--air)}
+.pr2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.pr2 div{border-top:1px solid #57544d;padding-top:10px}
+.pr2 span{display:block;font-size:13px;color:#cfcfc4}
+.pr2 b{display:block;margin-top:4px;font:400 clamp(38px,4.4vw,52px)/1 var(--display);letter-spacing:-.03em;color:var(--air)}
+.plan ul{display:grid;gap:10px;margin-top:22px;font-size:15.5px;line-height:1.4}
+.plan li{display:grid;grid-template-columns:20px 1fr;gap:10px}
+.plan li .iso{width:15px;margin-top:4px}
+.plan .fine{margin-top:auto;padding-top:20px;font-size:13px;color:#a9a99d}
+.paid{display:grid;gap:6px;margin-top:14px;padding:18px 22px;border-radius:22px;box-shadow:inset 0 0 0 1px #57544d;font-size:15px;color:#cfcfc4}
+.paid b{color:var(--electric);font:400 20px/1.1 var(--display)}
+@media(min-width:900px){.plans{grid-template-columns:1fr 1fr;gap:18px}.paid{grid-template-columns:auto 1fr;gap:24px;align-items:center}}
+
+/* ownership */
+.own{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px}
+.own li .iso{width:22px;margin-bottom:10px;background-image:url(p/img/iso-graphite.webp);filter:none}
+.own h3{font-size:clamp(20px,2vw,24px)}
+.own p{margin-top:6px;font-size:14.5px;line-height:1.45;color:var(--stone)}
+@media(min-width:900px){.own{grid-template-columns:repeat(4,1fr);gap:28px}.own li{border-left:1px solid var(--line);padding-left:18px}.own li:first-child{border:0;padding-left:0}}
+
+/* close */
+.end{background:var(--electric)}
+.eg{display:grid;gap:30px;align-items:center}
+.end p.sub{color:#3d3b35}
+.end .acts{margin-top:28px}
+.end .btn.ink{min-height:64px;font-size:19px;padding-left:30px}
+.card2{padding:22px;border-radius:24px;background:var(--graphite);color:var(--air);font-size:15px}
+.card2 div{padding:10px 0;border-bottom:1px solid #4a4842}.card2 div:last-child{border:0}
+.card2 span{display:block;font-size:12px;color:#a9a99d}
+.card2 a{display:inline-flex;align-items:center;min-height:44px;margin-block:-12px;text-decoration:none;font-weight:500}
+@media(hover:hover){.card2 a:hover{color:var(--electric)}}
+@media(min-width:900px){.eg{grid-template-columns:1.3fr 1fr;gap:64px}}
+footer{background:var(--graphite);color:var(--band);padding-block:40px 28px}
+footer .big{font:400 clamp(40px,6vw,74px)/1 var(--display);letter-spacing:-.03em}
+footer .bt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:30px;padding-top:20px;border-top:1px solid #57544d;font-size:13px;color:#a9a99d}
+footer img{height:30px;width:auto}
+
+
+/* hero phone: the job sizer, a text with a photo, a callback */
+.sz{gap:10px}
+.sz .who{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid #34322d;font-weight:600;font-size:15px}
+.sz .who img,.msgs .who img{width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff;padding:4px}
+.mini{position:relative;height:150px;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#bfe3f2,#e9f4ec 70%)}
+.mini svg{position:absolute;inset:0;width:100%;height:100%}
+.mini .tr{transition:transform .6s var(--ease)}
+.pk{display:grid;gap:7px}
+.pk div{display:flex;flex-wrap:wrap;gap:6px}
+.pk span{padding:6px 10px;border-radius:99px;background:#26241f;color:#bdbdb2;font-size:12.5px;font-weight:600;transition:background-color .3s,color .3s}
+.pk span.on{background:var(--electric);color:var(--graphite)}
+.use{display:flex;justify-content:center;align-items:center;margin-top:auto;min-height:40px;border-radius:12px;background:var(--electric);color:var(--graphite);font-weight:600;font-size:14px;transition:transform .2s}
+.use.tap{transform:scale(.94)}
+.pic{align-self:flex-end;width:120px;height:90px;margin-top:6px;border-radius:16px 16px 6px 16px;background:url(img/bucket-palms.webp) center 30%/cover;box-shadow:0 0 0 2px var(--electric);opacity:0;transform:scale(.85);transition:.4s var(--ease)}
+.pic.on{opacity:1;transform:none}
+.msgs .who{border-bottom:1px solid #34322d}
+/* map: review counts */
+.gap{display:grid;gap:30px;margin-top:34px;align-items:start}
+@media(min-width:900px){.gap{grid-template-columns:1.15fr .85fr;gap:56px}}
+.rank{display:grid;gap:10px;padding:22px;border-radius:22px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line)}
+.rank li{display:grid;grid-template-columns:minmax(0,150px) 1fr auto;gap:12px;align-items:center;font-size:15px}
+.rank li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank i{display:block;height:14px;border-radius:99px;background:var(--soft);transform:scaleX(0);transform-origin:0 50%;transition:transform 1.1s var(--ease)}
+.rank.on i{transform:scaleX(var(--w))}
+.rank li.me{font-weight:600}.rank li.me i{background:var(--perf)}
+.rank b{font:400 22px/1 var(--display);font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.rank .cap{display:block;margin-top:6px;font-size:13px;color:var(--stone)}
+.gap .lst{display:grid;gap:16px}
+.gap .lst li{border-top:3px solid var(--perf);padding-top:12px}
+.gap .lst h3{font-size:22px}
+.gap .lst p{margin-top:6px;font-size:15.5px;line-height:1.45;color:var(--stone)}
+.guar{margin-top:14px;padding:18px 22px;border-radius:22px;background:var(--electric);color:var(--graphite);font-size:15.5px}
+.guar b{display:block;font:400 22px/1.15 var(--display);margin-bottom:4px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="duo" href="#top" aria-label="RevUp, proposal for Hilltop Trees and Garden"><img src="p/img/revup-for-light-bg.webp" width="572" height="160" alt="RevUp"><span class="bmc"><img src="img/logo-dark.png" width="520" height="379" alt="Hilltop Trees and Garden"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#demo">The new site</a><a href="#compare">Before and after</a><a href="#map">Google</a><a href="#investment">Investment</a>
+      <a class="pill" href="site/"><b>My website</b><i><span class="iso"></span></i></a>
+    </nav>
+  </div>
+  <span class="prog" aria-hidden="true"></span>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hg">
+    <div>
+      <p class="for">Proposal for Hilltop Trees &amp; Garden LLC</p>
+      <h1>Snap it. Text it. <span>Book it.</span></h1>
+      <p class="lead">A website where South Florida homeowners <b>size up their tree job in four taps and text you a photo,</b> ready to quote. Plus the Google work to put Hilltop in the map next to the big names.</p>
+      <div class="chips"><span class="e">Quote by text</span><span class="e">Photo of the job</span><span>English &amp; Spanish</span><span>Miami-Dade &amp; Broward</span></div>
+      <div class="acts"><a class="btn" href="site/">See my website<span class="go"><span class="iso"></span></span></a><a class="btn o" href="#demo">Read the plan</a></div>
+    </div>
+    <div>
+      <div class="phone" aria-label="Animation: a homeowner sizes up a palm job, texts it with a photo, and Hilltop calls back" role="img">
+        <div class="scr">
+          <div class="bar"><span>9:41</span><i></i><span>5G</span></div>
+          <div class="st sz on" data-s="0">
+            <div class="who"><img src="img/mark-dark.png" width="378" height="420" alt="">Size up my job</div>
+            <div class="mini">
+              <svg viewBox="0 0 240 150" aria-hidden="true">
+                <rect y="124" width="240" height="26" fill="#5f9c47"/>
+                <path d="M18 124V96h60v28z" fill="#f4ede0"/><path d="M12 98l36-22 36 22z" fill="#b4563a"/>
+                <rect x="92" y="120" width="40" height="8" rx="2" fill="#5cc6e0" stroke="#fff" stroke-width="2"/>
+                <g class="tr" id="mp" style="transform:translate(170px,124px) scale(.45)"><path d="M-4 0C-2-80 6-160 2-230h6C14-160 5-80 5 0z" fill="#8a6b48"/><g fill="#3b7d3a"><path d="M5-230c-30-6-60 6-80 30 28-14 54-18 80-24z"/><path d="M5-230c30-6 60 6 80 30-28-14-54-18-80-24z"/><path d="M5-232c-18-22-46-30-70-26 26 4 50 14 70 28z"/><path d="M5-232c18-22 46-30 70-26-26 4-50 14-70 28z"/><path d="M5-232c-20 10-36 30-42 56 12-22 26-38 42-52z"/><path d="M5-232c20 10 36 30 42 56-12-22-26-38-42-52z"/></g></g>
+                <g class="tr" id="mp2" style="opacity:0;transform:translate(205px,124px) scale(.38)"><path d="M-4 0C-2-80 6-160 2-230h6C14-160 5-80 5 0z" fill="#8a6b48"/><g fill="#3b7d3a"><path d="M5-230c-30-6-60 6-80 30 28-14 54-18 80-24z"/><path d="M5-230c30-6 60 6 80 30-28-14-54-18-80-24z"/><path d="M5-232c-18-22-46-30-70-26 26 4 50 14 70 28z"/><path d="M5-232c18-22 46-30 70-26-26 4-50 14-70 28z"/></g></g>
+              </svg>
+            </div>
+            <div class="pk">
+              <div id="k-job"><span>Removal</span><span>Trimming</span><span>Palms</span><span>Stump</span></div>
+              <div id="k-size"><span>Below roof</span><span>Roof height</span><span>30–60 ft</span></div>
+              <div id="k-n"><span>1</span><span>2–3</span><span>Near the pool</span></div>
+            </div>
+            <span class="use" id="use">Text it with a photo</span>
+          </div>
+          <div class="st msgs" data-s="1">
+            <div class="who"><img src="img/mark-dark.png" width="378" height="420" alt="">Hilltop</div>
+            <div class="bub" id="bub"></div><div class="pic" id="pic"></div><span class="dl" id="dl">Delivered</span>
+          </div>
+          <div class="st ok" data-s="2">
+            <div class="card"><span class="iso e"></span><h3>Albi calls back</h3><p>With a free quote, from the photo.</p></div>
+            <div class="sum"><b>Arrives ready to quote</b>Palm trimming · 30–60 ft · 2–3 palms · near the pool · photo</div>
+          </div>
+        </div>
+      </div>
+      <div class="steps" aria-hidden="true"><span class="on">1 · Size up</span><span>2 · Text</span><span>3 · Quote</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="demo" style="padding-top:0">
+  <div class="wrap">
+    <p class="marker"><span>/01</span><span>What the new site does, and what comes next</span></p>
+    <div class="fbg">
+      <h2 class="h2">Built for <span class="t">tree jobs.</span></h2>
+      <ol class="fb">
+        <li><span class="n">1</span><p><b>A job sizer.</b> Job, height, how many and details in four taps; it goes out as a text with a photo of the tree.</p><span class="tag d"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span>In the demo</span><span class="sr">In the demo</span></span></li>
+        <li><span class="n">2</span><p><b>Your own jobs and equipment</b>, including a real stump job, before and after, side by side.</p><span class="tag d"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span>In the demo</span><span class="sr">In the demo</span></span></li>
+        <li><span class="n">3</span><p><b>5.0 from 21 Google reviews</b>, up to date, with your customers’ own words.</p><span class="tag d"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span>In the demo</span><span class="sr">In the demo</span></span></li>
+        <li><span class="n">4</span><p><b>One number, English and Spanish.</b> Call or text (305) 399-8924 from every screen, and a storm line up top.</p><span class="tag d"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span>In the demo</span><span class="sr">In the demo</span></span></li>
+        <li><span class="n">5</span><p><b>Close the review gap</b> in the Google map.</p><span class="tag">Plan below</span></li>
+        <li><span class="n">6</span><p><b>Google Ads</b> for removals, palms and stumps.</p><span class="tag">Plan below</span></li>
+        <li><span class="n">7</span><p><b>Pricing and ownership</b>, itemized.</p><span class="tag">Below</span></li>
+      </ol>
+    </div>
+    <p class="todo">Before launch: your OK on every photo and claim, which number rings the crew, your hours, and anything you want added (licenses, ISA, years in business). Up to 3 rounds of changes, or we start fresh.</p>
+  </div>
+</section>
+
+<section class="dark" id="compare">
+  <div class="wrap">
+    <p class="marker"><span>/02</span><span>Your current site and the new one</span></p>
+    <h2 class="h2">Before <span class="t">and after.</span></h2>
+    <p class="sub mut">Your current site looks good. The new one turns a visit into a quote request, by text, with a photo.</p>
+    <div class="cmp">
+      <div class="slider">
+        <div class="sv" id="sv">
+          <img src="p/img/after.webp" width="600" height="1298" alt="The new Hilltop home page on a phone, with call and free quote buttons" loading="lazy">
+          <img class="b" src="p/img/before.webp" width="600" height="1298" alt="The current Hilltop home page on a phone" loading="lazy">
+          <span class="lb l">Before</span><span class="lb r">Now</span><span class="h" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="100" aria-label="Slide to compare the current site and the new one">
+        </div>
+      </div>
+      <div>
+        <div class="tbl">
+          <div class="hd"><span></span><span>Before</span><span>Now</span></div>
+          <div class="row"><h3>First screen</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>Tree care, landscapes and hardscape</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>Tree removal, palms and stumps up front, with call and text</span></div></div>
+          <div class="row"><h3>Getting a quote</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>A form: name, phone, service</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>Size the job in four taps, then text it with a photo</span></div></div>
+          <div class="row"><h3>Reviews</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>“5.0 on Google, 17 reviews”</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>5.0 · 21 Google reviews, with customers’ own words</span></div></div>
+          <div class="row"><h3>Proof of work</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>Photo galleries</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>Your own stump job, before and after, side by side</span></div></div>
+          <div class="row"><h3>Phone numbers</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>(305) 399-8924 and (786) 981-5233</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>One number on every button</span></div></div>
+          <div class="row"><h3>Languages</h3><div class="was"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg><span><span class="sr">Before: </span>English only</span></div><div class="now"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg><span><span class="sr">Now: </span>English and Spanish</span></div></div>
+        </div>
+        <p class="cmp-note">Checked on a phone, December 7, 2026: hilltoptreesandgarden.com, your Google profile and the new demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <p class="marker"><span>/03</span><span>The Google map, today</span></p>
+    <h2 class="h2">5.0 stars. <span class="t">Not enough reviews yet.</span></h2>
+    <p class="sub">We searched “tree service” near 33165 on Google Maps. Hilltop wasn’t in the first 10 results. The ones on top have the same 5.0, with many more reviews.</p>
+    <div class="gap">
+      <div>
+        <ol class="rank" id="rank">
+          <li><span>Acosta Tree Service</span><i style="--w:1"></i><b>376</b></li>
+          <li><span>One Two Tree</span><i style="--w:.907"></i><b>341</b></li>
+          <li><span>OnTop Tree Service</span><i style="--w:.497"></i><b>187</b></li>
+          <li><span>Premium Tree Service</span><i style="--w:.263"></i><b>99</b></li>
+          <li><span>Affordable Tree Service</span><i style="--w:.194"></i><b>73</b></li>
+          <li class="me"><span>Hilltop Trees &amp; Garden</span><i style="--w:.056"></i><b>21</b></li>
+        </ol>
+        <p class="src">Google reviews per business. Source: Google Maps, search “tree service near Miami, FL 33165”, December 7, 2026. Results change by location and day.</p>
+      </div>
+      <ul class="lst">
+        <li><h3>Reviews after every job</h3><p>A short link and a QR code for the truck, so happy customers can review in 30 seconds. More recent reviews help you rank higher in the map.</p></li>
+        <li><h3>A complete Google profile</h3><p>Every service, your 10 cities, real job photos and weekly posts. We manage it for you.</p></li>
+        <li><h3>Same domain, same rankings</h3><p>The new site stays on hilltoptreesandgarden.com. Pages that bring traffic keep their address, the rest get a 301 redirect, and we check Search Console weekly the first month.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="green" id="google">
+  <div class="wrap">
+    <p class="marker"><span>/04</span><span>Google Ads for Miami-Dade and Broward</span></p>
+    <h2 class="h2">Google Ads <span class="t">that keep the truck busy.</span></h2>
+    <p class="sub mut">While the reviews grow, ads put you at the top of Google today, for the jobs you want.</p>
+    <ol class="flow">
+      <li><span class="w">Budget</span><h3>$500/mo to start</h3><p>Paid directly to Google. We raise or lower it with your schedule, without turning it on and off.</p></li>
+      <li><span class="w">Campaigns</span><h3>One per job</h3><p>Tree removal, trimming and palms, stump grinding, and storm cleanup, each with its own budget, only in your 10 cities.</p></li>
+      <li><span class="w">Results</span><h3>Cost per booked job</h3><p>Every call, text and quote request from an ad is tracked. Each month you see what each booked job cost.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="dark" id="investment">
+  <div class="wrap">
+    <p class="marker"><span>/05</span><span>Investment</span></p>
+    <div class="plans">
+      <article class="plan">
+        <p class="k">Option A · Complete growth plan</p>
+        <h3>Website free + everything Google</h3>
+        <p class="price"><b>$550</b><span>/mo · first 3 months</span></p>
+        <p class="then">Then <b>$750/mo</b>, month to month. 3-month minimum.</p>
+        <ul>
+          <li><span class="iso"></span><span><b>New website, free:</b> build, full migration and digital history research</span></li>
+          <li><span class="iso"></span><span><b>Google Ads</b> setup and management</span></li>
+          <li><span class="iso"></span><span><b>Google Business Profile</b> management, including the review plan</span></li>
+          <li><span class="iso"></span><span><b>Advanced SEO</b> and visibility in AI platforms (ChatGPT, Gemini)</span></li>
+          <li><span class="iso"></span><span><b>Website maintenance and management</b>, including basic changes</span></li>
+        </ul>
+        <p class="fine">Sold as one package: services can’t be split to lower the fee.</p>
+      </article>
+      <article class="plan">
+        <p class="k">Option B · Website only</p>
+        <h3>One-time payment</h3>
+        <div class="pr2"><div><span>Basic: as you see it</span><b>$1,590</b></div><div><span>With admin panel</span><b>$2,390</b></div></div>
+        <ul>
+          <li><span class="iso"></span><span><b>Full migration</b> of everything you have today</span></li>
+          <li><span class="iso"></span><span><b>Research</b> of Hilltop’s digital history to keep what works</span></li>
+          <li><span class="iso"></span><span><b>Up to 3 rounds</b> of changes</span></li>
+          <li><span class="iso"></span><span><b>Admin panel:</b> you or your team edit text and images yourselves, no code and no need for us</span></li>
+        </ul>
+      </article>
+    </div>
+    <p class="guar"><b>Our Google Ads guarantee</b>If after 3 months the ads haven’t brought back what you invested, the next month of management is on us. No long-term contract.</p>
+    <p class="paid"><b>Paid directly by Hilltop</b><span>Hosting (to the hosting company), domain, and Google Ads spend (to Google; recommended start $500/mo). Never marked up by us.</span></p>
+  </div>
+</section>
+
+<section id="ownership">
+  <div class="wrap">
+    <p class="marker"><span>/06</span><span>Ownership, timeline and support</span></p>
+    <ul class="own">
+      <li><span class="iso"></span><h3>Everything in your name</h3><p>Domain, Google Ads account, Analytics, Search Console and Business Profile. We work with access you grant.</p></li>
+      <li><span class="iso"></span><h3>Your website files</h3><p>You receive the full code folder of the site. It’s yours, with us or without us.</p></li>
+      <li><span class="iso"></span><h3>2–3 weeks to launch</h3><p>Depends on how often we meet and on receiving the access and data needed to migrate properly.</p></li>
+      <li><span class="iso"></span><h3>Support 24/7</h3><p>We reply in minutes by WhatsApp, text, email or phone. Any change or information you need, done within 24 hours.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="end" id="walk">
+  <div class="wrap eg">
+    <div>
+      <h2 class="h2">Let’s walk through it.</h2>
+      <p class="sub">On a 20-minute call: the job sizer on your phone, the text that reaches you with the photo, and the plan to close the review gap.</p>
+      <div class="acts"><a class="btn ink" href="site/">See my new website<span class="go"><span class="iso"></span></span></a></div>
+    </div>
+    <div class="card2">
+      <div><span>Agency</span>Rev Up Agency Group</div>
+      <div><span>Email</span><a href="mailto:info@revupagencygroup.com">info@revupagencygroup.com</a></div>
+      <div><span>Web</span><a href="https://revupagencygroup.com" target="_blank" rel="noopener">revupagencygroup.com</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Driven by data.<br>Powered by growth.</p>
+    <div class="bt"><img src="p/img/revup-for-dark-bg.webp" width="819" height="260" alt="RevUp"><span>© 2026 RevUp Agency Group LLC · Proposal for Hilltop Trees &amp; Garden</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const seen = (el, fn, t = .35) => { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } }), { threshold: t }); (el.length !== undefined ? el : [el]).forEach(x => io.observe(x)); };
+
+/* header: reading progress and the section you're in */
+const prog = $('.prog'), links = $$('.nav a[href^="#"]'), secs = links.map(a => $(a.getAttribute('href')));
+const onScroll = () => {
+  const h = document.documentElement.scrollHeight - innerHeight; prog.style.setProperty('--p', h > 0 ? scrollY / h : 0);
+  let cur = -1; secs.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .4) cur = i; }); links.forEach((a, i) => a.classList.toggle('on', i === cur));
+};
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* hero phone: size up, text with photo, callback; plays while visible */
+const st = $$('.st'), dots = $$('.steps span'), bub = $('#bub'), dl = $('#dl'), use = $('#use'), pic = $('#pic'), mp = $('#mp'), mp2 = $('#mp2');
+const TEXT = "Hi Albi, I have 2–3 palms to trim, about 30–60 ft, next to the pool. Photo attached.";
+const show = i => { st.forEach((s, j) => s.classList.toggle('on', j === i)); dots.forEach((d, j) => d.classList.toggle('on', j === i)); };
+const pickOn = (id, n) => $$('#' + id + ' span').forEach((s, j) => s.classList.toggle('on', j === n));
+const wait = ms => new Promise(r => setTimeout(r, ms));
+let live = false, running = false;
+async function story() {
+  if (running) return; running = true;
+  while (live) {
+    show(0); bub.textContent = ''; dl.classList.remove('on'); pic.classList.remove('on'); ['k-job', 'k-size', 'k-n'].forEach(k => pickOn(k, -1));
+    mp.style.transform = 'translate(170px,124px) scale(.3)'; mp2.style.opacity = 0; await wait(900);
+    pickOn('k-job', 2); await wait(800);
+    pickOn('k-size', 2); mp.style.transform = 'translate(170px,124px) scale(.47)'; await wait(900);
+    $$('#k-n span')[1].classList.add('on'); mp2.style.opacity = 1; await wait(700); $$('#k-n span')[2].classList.add('on'); await wait(700);
+    use.classList.add('tap'); await wait(220); use.classList.remove('tap'); await wait(300);
+    show(1); await wait(500);
+    for (let k = 0; k <= TEXT.length && live; k += 2) { bub.innerHTML = TEXT.slice(0, k).replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<span class="cur"></span>'; await wait(26); }
+    bub.textContent = TEXT; pic.classList.add('on'); await wait(500); dl.classList.add('on'); await wait(1300);
+    show(2); await wait(3200);
+  }
+  running = false;
+}
+if (still) { show(1); bub.textContent = TEXT; pic.classList.add('on'); dl.classList.add('on'); }
+else new IntersectionObserver(e => { live = e[0].isIntersecting; if (live) story(); }, { threshold: .3 }).observe($('.phone'));
+
+/* feedback rows tick one after another */
+seen($('.fb'), fb => [...fb.children].forEach((li, i) => setTimeout(() => li.classList.add('on'), still ? 0 : 140 * i)), .2);
+
+/* before and after: sweeps once on its own, then follows the finger */
+const sv = $('#sv'), rng = sv.querySelector('input');
+const setX = v => { sv.style.setProperty('--x', v + '%'); rng.value = v; };
+let touched = false; rng.addEventListener('input', () => { touched = true; setX(rng.value); });
+seen(sv, () => {
+  if (still || touched) return setX(50);
+  const t0 = performance.now(), path = t => t < 1 ? 100 - 85 * (1 - (1 - t) ** 3) : 15 + 35 * (1 - (1 - Math.min(1, t - 1)) ** 3);
+  const step = now => { if (touched) return; const t = (now - t0) / 1100; setX(Math.round(path(t) * 10) / 10); if (t < 2) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}, .5);
+seen($$('.row'), r => r.classList.add('on'), .4);
+
+/* map: bars grow */
+seen($('#rank'), r => r.classList.add('on'), .4);
+
+/* google: the three steps light up in order */
+seen($('.flow'), f => [...f.children].forEach((li, i) => setTimeout(() => li.classList.add('on'), still ? 0 : 600 * i)), .3);
+})();
+</script>
+</body>
+</html>
